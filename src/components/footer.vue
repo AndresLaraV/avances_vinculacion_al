@@ -45,6 +45,11 @@ const anio = new Date().getFullYear()
   max-height: 65px;
 }
 
+.pie-logos img:not(:first-child) {
+  max-height: 80px;
+  max-width: 240px;
+}
+
 .pie-derechos {
   background-color: #2f2f2f;
   color: #cccccc;
@@ -53,13 +58,31 @@ const anio = new Date().getFullYear()
   padding: 0.6rem;
 }
 
+/* Tablets */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .pie-logos img:first-child {
+    max-height: 65px;
+  }
+  
+  .pie-logos img:not(:first-child) {
+    max-height: 95px;
+    max-width: 280px;
+  }
+}
+
+/* Dispositivos móviles */
 @media (max-width: 768px) {
   .pie-logos {
     flex-direction: column;
   }
   
-  .pie-logos img {
-    max-height: 50px;
+  .pie-logos img:first-child {
+    max-height: 65px;
+  }
+  
+  .pie-logos img:not(:first-child) {
+    max-height: 100px;
+    max-width: 300px;
   }
 }
 </style>
